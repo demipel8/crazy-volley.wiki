@@ -1,4 +1,4 @@
-#HTML5 Videogame Programming
+###HTML5 Videogame Programming
 *How to make a 2D videogame using HTML5 technologies*
 
 ##Abstract
