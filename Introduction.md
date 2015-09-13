@@ -18,10 +18,8 @@ Maintain all the project open source during and after its development.
 
 ##Project structure
 
-We will begin by explaining the virtues and weaknesses of the chosen technology with a SWOT analysis. After its use is established we will turn to examine the different frameworks that now days are available and choosing the one that suits more our game.
+On the state of art chapter, the JS environment will be analyzed from a game developing perspective. After a brief introduction to the ecosystem, a SWOT analysis will explain the benefits and disadvantages of making web games. 
 
-Later the environment setup will be done and basic prototyping will design split into the different features intended to be taught to those who read this thesis.
+The following chapter will discuss different concerns on the technologies that are going to be used, the specification of the API and use cases.
 
-Once the prototype is finished and depending on the time left a Roadmap will be done for including new features to the game and polishing the already present ones until we have a final product.
-
-Finally we will ship the game into as many platforms as we can and see the impact of the game itself.
+In solution design chapter, find some specific implementations being explained as well as the development of the game. Extension mechanisms of the wrapper and deployment into production through a static objects pipeline is also discussed as is very important for web technologies.  
