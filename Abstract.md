@@ -1,5 +1,6 @@
 ###HTML5 Videogame Programming
 *How to make a 2D videogame using HTML5 technologies*
+
 *Álvaro MartÍnez de Miguel*
 
 ##Abstract
