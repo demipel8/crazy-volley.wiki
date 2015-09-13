@@ -1,0 +1,2 @@
+- **JS**: JavasScript
+- **MVP**: Minimum Viable Product
