@@ -16,10 +16,6 @@ Use the Wrapper to make the game *Crazy volley* , this way it can be tested for 
 
 Maintain all the project open source during and after its development.
 
-The thesis will part from the base that everyone has a basic knowledge of what a video-game is and basic game programming such as what is the game loop. So it will be focused on the language and the tools you can used given the objective platform, audience or type of mechanic the game has.
-
-All of the game code will be public at a github repository through the entire process.
-
 ##Project structure
 
 We will begin by explaining the virtues and weaknesses of the chosen technology with a SWOT analysis. After its use is established we will turn to examine the different frameworks that now days are available and choosing the one that suits more our game.
