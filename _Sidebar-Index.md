@@ -1,6 +1,6 @@
 #Index
 - [**Abstract**](https://github.com/demipel8/crazy-volley/wiki/Abstract)
-- [**Acronyms**](https://github.com/demipel8/crazy-volley/wiki/Acronyms)
+- [**Acronyms and initialisms**](https://github.com/demipel8/crazy-volley/wiki/Acronyms-and-initialisms)
 - [**Introduction**](https://github.com/demipel8/crazy-volley/wiki/Introduction)
 - **State of art**
   - [**State of art review**](https://github.com/demipel8/crazy-volley/wiki/State-of-art-review)
