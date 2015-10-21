@@ -9,3 +9,9 @@ In November 1996, Netscape announced that it had submitted JavaScript to Ecma In
 After realizing the long process that took to release a new version of ECMAScript and the fast rhythm of the industry, 2015 brought the partial implementation of ES6 or [ES2015](http://www.ecma-international.org/ecma-262/6.0/) edition and it has been proposed to change the release cycle to a year. Being ES2016 the first of the new series of the standard.
 
 ##Characteristics of the language
+- C like syntax
+- OOP through prototypal inheritance
+- No variable typing
+- Scripting language with JIT compilation
+- Functional programming
+- Asynchronous programming (event loop).
