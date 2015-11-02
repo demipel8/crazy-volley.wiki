@@ -6,3 +6,4 @@
   - [**State of art review**](https://github.com/demipel8/crazy-volley/wiki/State-of-art-review)
     - [**HTML5**](https://github.com/demipel8/crazy-volley/wiki/HTML5)
     - [**JavaScript**](https://github.com/demipel8/crazy-volley/wiki/JavaScript)
+- **Problem analysis**
