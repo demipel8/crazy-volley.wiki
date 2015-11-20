@@ -11,7 +11,15 @@ After realizing the long process that took to release a new version of ECMAScrip
 ##Characteristics of the language
 - C like syntax
 - OOP through prototypal inheritance
-- No variable typing
+- **No variable typing**:JavaScript has typed values, not typed variables. The following built-in types are available:
+ - string
+ - number
+ - boolean
+ - null
+ - undefined
+ - object
+ - symbol (new to ES6)
+
 - Scripting language with JIT compilation
-- Functional programming
+- **Functional programming**: It has arrays instead of lists and objects instead of property lists. Functions are first class. It has closures. You get lambdas through anonymous functions..
 - Asynchronous programming (event loop).
