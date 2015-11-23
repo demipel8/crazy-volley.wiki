@@ -7,3 +7,4 @@
     - [**HTML5**](https://github.com/demipel8/crazy-volley/wiki/HTML5)
     - [**JavaScript**](https://github.com/demipel8/crazy-volley/wiki/JavaScript)
 - **Problem analysis**
+  - [**Needs of the project**](https://github.com/demipel8/crazy-volley/wiki/Needs-of-the-project)
