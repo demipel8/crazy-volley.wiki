@@ -8,7 +8,7 @@ Thus is my wish to collect all the experiences I've had making mini-games for my
 
 ##Objectives
 
-The objective behind this final project is to offer an wrapper API that collects all the basic needs for an HTML5 game to be implemented. Leave the API opened so it can be extended or make use of different implementation so students can try the wide variety of libraries available on the JS environment.
+The objective behind this final project is to offer an wrapper API that collects all the basic needs for an HTML5 game to be implemented. Leave the API opened so it can be extended or make use of different implementation sso students can try the wide variety of libraries available on the JS environment.
 
 Make the Wrapper from a requirements specification, which will be extracted from an analysis of the basics needs a videogame has. Make a complete GDD of the game.
 
