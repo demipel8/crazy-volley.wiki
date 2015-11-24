@@ -9,3 +9,4 @@
 - **Problem analysis**
   - [**Needs of the project**](https://github.com/demipel8/crazy-volley/wiki/Project-needs)
   - [**specification**](https://github.com/demipel8/crazy-volley/wiki/Specification)
+    - [**Loader**](https://github.com/demipel8/crazy-volley/wiki/Loader)
